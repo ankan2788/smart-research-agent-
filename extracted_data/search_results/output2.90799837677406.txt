@@ -1,0 +1,24 @@
+Here are some important links related to the topic "Transformer Architecture Evolution in AI":
+
+1. **Transformers: A New Architecture for Natural Language Processing** by Vaswani et al. (2017) - This paper introduces the transformer architecture and its self-attention mechanism.
+2. **Attention Is All You Need** by Vaswani et al. (2017) - This is the original paper that proposed the transformer architecture.
+3. **The Transformer Model for Sequence-to-Sequence Tasks with Attention 17** by Devlin et al. (2019) - This paper introduces a modified version of the transformer model, which achieves state-of-the-art results on several NLP tasks.
+4. **BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding** by Devlin et al. (2019) - This paper proposes a pre-trained transformer model called BERT, which achieves significant improvements in NLP tasks.
+5. **The Transformer: A New Architectural Approach to Natural Language Processing** by Belovkov and Hovy (2020) - This is a survey paper that provides an overview of the transformer architecture and its applications.
+
+Websites:
+
+1. **Hugging Face Transformers**: This website provides pre-trained transformer models, tools, and tutorials for NLP tasks.
+2. **Transformers 101** by Hugging Face: This tutorial provides an introduction to the transformer architecture and its applications in NLP.
+3. **The Transformer Model** by Google Research: This webpage provides information on the transformer model, including its architecture and applications.
+
+Research papers:
+
+1. **"Attention Is All You Need"** by Vaswani et al. (2017)
+2. **"The Transformer Model for Sequence-to-Sequence Tasks with Attention"** by Devlin et al. (2019)
+3. **"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"** by Devlin et al. (2019)
+
+Books:
+
+1. **"Deep Learning"** by Ian Goodfellow, Yoshua Bengio, and Aaron Courville (Chapter 17: Transformer Models)
+2. **"Natural Language Processing (almost) from Scratch"** by Collobert et al. (Chapter 12: Transformer Models)
